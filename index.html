@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FIRST HOUR</title>
+  <meta name="description" content="A calm, private first-response guide for online blackmail, harassment, leaked images, and impersonation." />
+  <meta name="robots" content="noindex, nofollow" />
+  <!-- Strict offline/privacy CSP: blocks unexpected external scripts, styles, fonts, images, and frames -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'self';" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/screens.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link" id="skip-link">Skip to main content</a>
+
+  <!-- Single compact sticky header: keeps Quick Exit and Language Switch one tap away on every screen -->
+  <header class="site-header" id="site-header" role="banner">
+    <div class="header-inner">
+      <button type="button" class="brand-mark" data-nav="start" id="brand-btn" aria-label="FIRST HOUR home">
+        <span class="brand-text">FIRST HOUR</span>
+      </button>
+
+      <!-- Primary navigation shown inline on desktop (>= 900px) -->
+      <nav class="header-nav-desktop" id="desktop-nav" aria-label="Main navigation"></nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Switch color theme" aria-pressed="false">
+          <svg class="icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+        <div class="lang-switch" id="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="roman-ur" aria-pressed="false">Roman UR</button>
+        </div>
+        <button type="button" class="btn-quick-exit" id="quick-exit-btn">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+          <span class="exit-label-full" id="quick-exit-label">Quick exit</span>
+          <span class="exit-label-short" aria-hidden="true">Exit</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Inline mobile navigation strip (scrolls with page to stay under 15% sticky height cap) -->
+  <nav class="mobile-nav-strip" id="mobile-nav" aria-label="Section navigation"></nav>
+
+  <!-- Subtle live-region announcements for screen readers -->
+  <div class="sr-only" id="sr-announcer" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Toast feedback banner -->
+  <div class="toast-host" id="toast-host" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Main screen container -->
+  <main id="main-content" class="main-content" tabindex="-1"></main>
+
+  <!-- Quiet, clutter-free footer -->
+  <footer class="site-footer" id="site-footer" role="contentinfo"></footer>
+
+  <!-- Neutral cover screen shown immediately on Quick Exit (offline-safe, zero network requests) -->
+  <div id="neutral-screen" class="neutral-screen" hidden></div>
+
+  <!-- Classic script tags in strict dependency order so double-clicking index.html (file://) works -->
+  <script src="js/config.js"></script>
+  <script src="data/strings.en.js"></script>
+  <script src="data/strings.roman-ur.js"></script>
+  <script src="data/crisis-terms.js"></script>
+  <script src="data/situations.js"></script>
+  <script src="data/helplines.js"></script>
+  <script src="data/flows.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/safety.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/evidence.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
